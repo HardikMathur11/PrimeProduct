@@ -1,20 +1,20 @@
-# PrimeProducts 🚀
+# PrimeProducts 📦
 A clean, scalable REST API and React Dashboard for managing inventory. Built as a assignment to showcase secure authentication, role-based access control (RBAC), and good API design.
 
-## 🌟 Project Overview
+## 1. Project Overview 📋
 This project is an inventory management platform with two roles:
 - **User:** Can add, update, and manage their own personal products.
 - **Admin:** Has full access to view, edit, and delete any user and any product across the entire system. 
 
 The backend focuses on security and modular route design, while the frontend provides a clean, modern interface to test the APIs smoothly.
 
-## 🛠️ Technology Stack
+## 2. Technology Stack ⚙️
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB, Mongoose
 - **Security:** JWT (stored in HttpOnly cookies), bcrypt for password hashing
 - **Frontend:** React (Vite), Tailwind CSS, Context API, Axios
 
-## 🚀 Quick Start Guide
+## 3. Quick Start Guide ⚡
 
 ### 1. Environment Setup
 Create a `.env` file in the `Backend/` folder. (Note: using hardcoded values here for easy testing!)
@@ -42,7 +42,7 @@ npm run dev
 
 ---
 
-## 📚 API Endpoints
+## 4. API Endpoints 🔗
 The backend uses modular routing. Below are the core routes used in this application and who can access them.
 
 | Method | Endpoint | Description | Access Level | 
@@ -58,11 +58,12 @@ The backend uses modular routing. Below are the core routes used in this applica
 | `POST` | `/api/v1/user/admin/register`| Register a new Admin account | **Admin Only** |
 | `DELETE`| `/api/v1/user/admin/remove/:id`| Delete a user profile | **Admin Only** |
 
-> **Testing with Postman:** I have included a `postman_collection.json` file in the `Backend/` directory. You can import this directly into Postman to automatically get all endpoints perfectly set up to test!
+### 🧪 Testing with Postman
+I have included a `postman_collection.json` file in the `Backend/` directory. You can import this file directly into Postman to automatically get all 10 core endpoints perfectly configured with their required payload bodies for immediate execution!
 
 ---
 
-## 👨‍💻 Developed By
+## 5. Developed By 👨‍💻
 **Hardik Mathur**
 - **Email:** hardikmathur11@gmail.com
 - **LinkedIn:** [Hardik Mathur](https://www.linkedin.com/in/hardik-mathur-5a80a82ba)

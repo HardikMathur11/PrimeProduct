@@ -1,5 +1,5 @@
 # PrimeProducts 🚀
-A clean, scalable REST API and React Dashboard for managing inventory. Built as a full-stack internship assignment to showcase secure authentication, role-based access control (RBAC), and good API design.
+A clean, scalable REST API and React Dashboard for managing inventory. Built as a assignment to showcase secure authentication, role-based access control (RBAC), and good API design.
 
 ## 🌟 Project Overview
 This project is an inventory management platform with two roles:

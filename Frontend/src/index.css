@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+html, body, #root {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background-color: #f8fafc; /* slate-50 default background to prevent white flashes */
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  flex: 1;
+}
